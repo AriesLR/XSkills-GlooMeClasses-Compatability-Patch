@@ -1,0 +1,12 @@
+{
+    "type": "content",
+    "modid": "xskillsgloomecompat",
+    "name": "XSkills GlooMeClasses Compatability Patch",
+    "description" : "Integrates GlooMeClasses with XSkills, allowing its classes to receive the appropriate EXP bonuses.",
+    "authors": ["AriesLR"],
+    "version": "0.1.0",
+    "dependencies": {
+        "xskills": "",
+        "gloomeclasses": ""
+    }
+}
